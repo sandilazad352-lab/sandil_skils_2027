@@ -87,3 +87,12 @@ Keep these ready for when you reach **Radar, EW, Robotics, UAV, and AI**:
 - **Control Systems (Month 4 Gov & UAV):** *Modern Control Engineering* — **Katsuhiko Ogata**
 - **Robotics & ROS 2 (Month 6):** *Mastering ROS 2 for Robotics Programming* / Official ROS 2 Humble/Jazzy Docs
 - **AI / Computer Vision (Month 8):** *Deep Learning with PyTorch* — **Eli Stevens, Luca Antiga, Thomas Viehmann** + OpenCV/Ultralytics Docs
+
+---
+
+## 4. Optional Bengali Refresher (`shikkhok.com` Alignment Note)
+`http://shikkhok.com/` is an archived (2012–2017) introductory platform. Since you already have **7+ years of embedded experience** and a **B.Sc. in EEE**, **do NOT use it as a primary textbook**—several key courses are incomplete (e.g., *Signal Processing* stops at Lecture 11 before Fourier/Laplace, *Linear Algebra* has 3/12 lectures).  
+Use it **only** for quick 1–2 hour Bengali intuition refreshers if needed:
+- `সিগনাল প্রসেসিং ও লিনিয়ার সিস্টেমস` (LTI & convolution basics)
+- `রোবটিক্স পরিচিতি` (6-lecture kinematics & A* overview)
+- `কম্পিউটার ভিশন পরিচিতি`, `MATLAB`, `PLC`, or `বিদেশে উচ্চশিক্ষা / IELTS`
