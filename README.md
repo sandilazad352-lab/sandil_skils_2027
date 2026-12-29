@@ -13,8 +13,8 @@
 ---
 
 ## 👋 About Me
-I am an **Electrical & Electronic Engineering (EEE)** graduate/engineer building a **future-proof 2027 career** across two complementary tracks:
-1. **Global High-Demand Engineering:** **Radar Systems, Digital Signal Processing (DSP), Electronic Warfare (EW), UAV/Drones, Robotics (ROS 2), Embedded Systems (STM32/ESP32/FPGA), and Edge AI**.
+I am an **Electrical & Electronic Engineering (EEE)** professional with hands-on experience in **STM32/GD32/ESP32 firmware, RT-Thread/LwIP/LVGL, Embedded Linux, Industrial Automation, and Smart Energy Monitoring**—now building a **future-proof 2027 career** across two complementary tracks:
+1. **Global High-Demand Engineering:** **Radar Systems, Digital Signal Processing (DSP), Electronic Warfare (EW), UAV/Drones, Robotics (ROS 2), FPGA, and Edge AI**.
 2. **Bangladesh Government & Power Sector:** Assistant Engineer (EEE) preparation for **PGCB, BPDB, DESCO, DPDC, NESCO, NPCBL, and BPSC/BCS**.
 
 ---
