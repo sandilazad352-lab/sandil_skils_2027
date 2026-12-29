@@ -60,3 +60,4 @@ Adjust hours based on whether you are currently working full-time or studying fu
 7. [07-tight-1-year-schedule-2027.md](file:///g:/2027/plan/2026-12-29/eee-career-roadmap/07-tight-1-year-schedule-2027.md) — Tight 1-Year (Jan–Dec 2027) Daily & Monthly Execution Schedule
 8. [08-month-01-jan-2027-daily.md](file:///g:/2027/plan/2026-12-29/eee-career-roadmap/08-month-01-jan-2027-daily.md) — Month 1 (Jan 2027) Hard Day-by-Day Breakdown
 9. [09-month-01-class-routine-and-books.md](file:///g:/2027/plan/2026-12-29/eee-career-roadmap/09-month-01-class-routine-and-books.md) — Class-Style Weekly Routine & Chapter-Wise Book List
+10. [10-pcb-high-speed-mixed-signal.md](file:///g:/2027/plan/2026-12-29/eee-career-roadmap/10-pcb-high-speed-mixed-signal.md) — High-Speed, Mixed-Signal & RF PCB Design (SI/PI/EMC)

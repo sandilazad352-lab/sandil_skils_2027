@@ -24,7 +24,7 @@ I am an **Electrical & Electronic Engineering (EEE)** professional with hands-on
 | Domain | Technologies & Tools |
 |---|---|
 | **DSP, Radar & EW** | Python (NumPy, SciPy), MATLAB, GNU Radio, SDR, Phased Arrays, CFAR, DOA (MUSIC/ESPRIT), DRFM/ESM/ECCM |
-| **Embedded & Hardware** | Embedded C, Modern C++, STM32, ESP32, FreeRTOS, KiCad (2/4-Layer PCB), Verilog/VHDL (FPGA DSP) |
+| **Embedded & Hardware** | Embedded C, Modern C++, STM32, ESP32, FreeRTOS, **High-Speed & Mixed-Signal PCB (KiCad/Altium, SI/PI/EMC)**, Verilog/VHDL (FPGA DSP) |
 | **UAV & Robotics** | ROS 2 (Humble/Jazzy), Gazebo, PX4, ArduPilot, MAVLink/MAVSDK, URDF, SLAM, Nav2 |
 | **AI & Edge Vision** | PyTorch, OpenCV, YOLOv8/YOLO11, ONNX, TensorRT, Kalman/EKF Sensor Fusion |
 | **EEE Core (Gov Track)** | Circuit Theory, Electrical Machines, Power Systems, Control Systems, Power Electronics, Analog & Digital |
@@ -50,6 +50,7 @@ I am an **Electrical & Electronic Engineering (EEE)** professional with hands-on
 | 04 | [BD Gov EEE Jobs](plan/2026-12-29/eee-career-roadmap/04-bd-gov-jobs-eee.md) | Target orgs, BUET/MIST exam syllabus, mock & question-bank plan |
 | 05 | [Global Remote & Freelance](plan/2026-12-29/eee-career-roadmap/05-global-remote-income.md) | GitHub portfolio standards, Upwork/remote niches, 90-day launch |
 | 06 | [Radar, DSP & Electronic Warfare](plan/2026-12-29/eee-career-roadmap/06-radar-dsp-electronic-warfare.md) | Pulse-Doppler, FMCW, CFAR, Beamforming, ESM/ECM/ECCM, SDR, FPGA |
+| 10 | [High-Speed & Mixed-Signal PCB](plan/2026-12-29/eee-career-roadmap/10-pcb-high-speed-mixed-signal.md) | 4/6-Layer Stackups, SI/PI/EMC, Impedance, Diff Pairs, RF CPWG |
 
 ### 📝 Daily Logs & Topics
 - [Daily Goals](plan/2026-12-29/topics/daily-goals.md) • [Learning](plan/2026-12-29/topics/learning.md) • [Projects](plan/2026-12-29/topics/projects.md) • [Notes](plan/2026-12-29/topics/notes.md)

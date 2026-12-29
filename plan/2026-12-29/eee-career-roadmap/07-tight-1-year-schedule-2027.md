@@ -29,11 +29,11 @@
 - **BD Gov:** Complete **Circuit Theory** + **Electronics (BJT/MOSFET/Op-Amp/Digital)** + 10 yrs PGCB/BPDB questions.
 - **Deliverable:** GitHub Repo #1 — *Python DSP & Filter Design Toolkit (FFT, STFT, FIR/IIR with plots)*.
 
-### Month 2 (Feb): Embedded Hardware + PCB (KiCad)
+### Month 2 (Feb): Embedded Hardware + High-Speed & Mixed-Signal PCB
 - **Tech:** STM32 / ESP32 (UART, SPI, I2C, PWM, ADC, DMA, FreeRTOS), PID motor control.
-- **Hardware:** KiCad 2/4-layer PCB design (power regulation + MCU + motor/sensor interface).
+- **Hardware:** KiCad 4-layer **Mixed-Signal & High-Speed PCB** (partitioning, solid GND plane, PDN decoupling, $50\,\Omega$/$90\,\Omega$/$100\,\Omega$ impedance, differential pairs, Buck hot-loop layout).
 - **BD Gov:** Complete **Electrical Machines** (Transformers, Induction, Synchronous, DC).
-- **Deliverable:** GitHub Repo #2 — *STM32/ESP32 PID Controller + Custom KiCad PCB (schematic, layout, BOM, 3D render)*.
+- **Deliverable:** GitHub Repo #2 — *STM32 PID Controller + 4-Layer Mixed-Signal/High-Speed KiCad PCB (schematic, layout, impedance spec, BOM, 3D render)*.
 
 ### Month 3 (Mar): RF Fundamentals & Radar DSP Core
 - **Tech:** RF basics (S-parameters, Smith Chart, Noise Figure, Link Budget, Antennas).
