@@ -14,8 +14,10 @@
 ---
 
 ## 👋 About Me
-I am an **Electrical & Electronic Engineering (EEE)** professional with hands-on experience in **STM32/GD32/ESP32 firmware, RT-Thread/LwIP/LVGL, Embedded Linux, Industrial Automation, and Smart Energy Monitoring**—now building a **future-proof 2027 career** across two complementary tracks:
-1. **Global High-Demand Engineering:** **Radar Systems, Digital Signal Processing (DSP), Electronic Warfare (EW), UAV/Drones, Robotics (ROS 2), FPGA, and Edge AI**.
+I am an **Electrical & Electronic Engineering (B.Sc. in EEE, City University)** professional with **7+ years of experience** across **SNOWTEX GROUP** (Industrial Automation & IIoT), **ERA Infotech Limited** (AWS IoT, FreeRTOS, CAN Bus), and **Technomagic Pvt. Ltd.** (STM32/Atmel/ESP32 Simulators).
+
+In **2027**, I am building a **future-proof career** across two complementary tracks:
+1. **Global High-Demand Engineering:** **Radar Systems, Digital Signal Processing (DSP), Electronic Warfare (EW), High-Speed & Mixed-Signal PCB, UAV/Drones, Robotics (ROS 2), FPGA, and Edge AI**.
 2. **Bangladesh Government & Power Sector:** Assistant Engineer (EEE) preparation for **PGCB, BPDB, DESCO, DPDC, NESCO, NPCBL, and BPSC/BCS**.
 
 ---
