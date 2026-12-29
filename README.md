@@ -7,6 +7,7 @@
 [![Focus](https://img.shields.io/badge/Focus-Radar%20%7C%20EW%20%7C%20UAV%20%7C%20Robotics%20%7C%20AI-0A66C2?style=for-the-badge)](#)
 [![Track](https://img.shields.io/badge/Track-BD%20Gov%20EEE%20%2B%20Global%20Remote-2EA44F?style=for-the-badge)](#)
 [![Year](https://img.shields.io/badge/Plan-2027%20(52%20Weeks)-FF6B00?style=for-the-badge)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sandil%20Azad-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sandil-azad-76508a382/)
 
 </div>
 
